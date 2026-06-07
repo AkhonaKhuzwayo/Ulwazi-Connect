@@ -1,0 +1,6 @@
+{
+  "name": "UlwaziConnect",
+  "description": "A cultural knowledge preservation and community marketplace platform designed to protect, share, and monetize Zulu cultural heritage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
